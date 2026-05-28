@@ -1,0 +1,110 @@
+#Exercise1
+class Dog:
+    def __init__(self, name):
+        self.name = name
+
+    def bark(self):
+        return f"{self.name} says woof"
+    
+
+#Exercise2
+class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    def area(self):
+        return self.height * self.width
+    
+
+
+#Exercise3
+class Counter:
+    def __init__(self, counter = 0):
+        self.counter = counter
+    
+    def value(self):
+        return self.counter
+    
+    def increment(self):
+        self.counter += 1
+
+
+#Exercise4
+class Point:
+    def __init__(self, X, Y):
+        self.X = X
+        self.Y = Y
+    
+    def __str__(self):
+        return (f"({self.X}, {self.Y})")
+
+#Exercise5
+class BankAccount:
+    def __init__(self, balance = 0):
+        self.balance = balance
+
+    def deposit(self, amount):
+        self.balance += amount
+
+    def withdraw(self, amount):
+        if amount <= self.balance:
+            self.balance -= amount
+
+
+#Exercise6
+class Temperature:
+    def __init__(self, temp):
+        self.temp = temp
+
+    def to_fahrenheit(self):
+        return self.temp * (9/5) + 32
+    
+
+#Exercise7
+class Student:
+    school = "kodcode"
+    def __init__(self, name):
+        self.name = name
+
+s1 = Student("A")
+s2 = Student("B")
+s2.name = "C"
+
+# print(s1.name, s2.name) #A C
+
+
+#Exercise8
+class Player:
+    player_count = 0
+    def __init__(self, name):
+        Player.player_count += 1
+        self.name = name
+
+
+
+#Exercise9
+class Money:
+    def __init__(self, amount):
+        self.amount = amount
+
+    def is_more_than(self, other):
+        return self.amount > other.amount
+
+
+#Exercise10
+class Playlist:
+    def __init__(self):
+        self.song_titles = []
+
+    def add(self, title):
+        self.song_titles.append(title)
+
+    def remove(self, title):
+        self.song_titles.remove(title)
+
+    def count(self):
+        return len(self.song_titles)
+    
+    def __str__(self):
+        return str(self.song_titles)
